@@ -70,25 +70,25 @@ The global HR software / HRIS market is valued at approximately **$23.0 billion�
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo HR](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo HR](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   **HR inside a full ERP**—LGPL-3.0, Python/PostgreSQL. **Community edition includes**: Employees, Recruitment, Time Off, and appraisals. **Critical limitation**: **Payroll and Appraisals are Enterprise-only**—pure Community deployment is limited to records, recruitment, and leave. **Best for**: businesses already running or planning to run Odoo for operations—accepting Enterprise licensing for payroll.
 
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
-  **The most mature open-source HR and payroll platform**—GPL-3.0, ~9,300+ GitHub stars. **Modules**: employee lifecycle, onboarding, leave and attendance with geolocation check-in, expense claims with multi-level approvals, performance management with goals/KRAs, **native payroll with salary structures and income tax slabs**, and accounting integration via ERPNext. **Pricing**: self-hosted free; **Frappe Cloud from $5/month** for a single site on shared servers. **Best for**: organizations wanting the deepest open-source HR/payroll feature set with ERPNext accounting integration.
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  **The most mature open-source HR and payroll platform**—GPL-3.0, ~9,300+ GitHub_Stars. **Modules**: employee lifecycle, onboarding, leave and attendance with geolocation check-in, expense claims with multi-level approvals, performance management with goals/KRAs, **native payroll with salary structures and income tax slabs**, and accounting integration via ERPNext. **Pricing**: self-hosted free; **Frappe Cloud from $5/month** for a single site on shared servers. **Best for**: organizations wanting the deepest open-source HR/payroll feature set with ERPNext accounting integration.
 
-- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   **Broadest free module set**—LGPL-2.1, Django stack, **nine modules included in every plan**: employees, recruitment, onboarding, attendance, leave, **payroll**, performance, assets, and helpdesk. **Self-hosting**: free forever if you run it, with Docker install. **Managed cloud**: $7/user/month. **Best for**: growing teams wanting broad HR functionality for free on a modern Python stack.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   **Battle-tested, globally recognized open-source HR platform**—GPL-2.0, PHP/Symfony/MySQL. **Core coverage**: employee records, time tracking, leave administration, and reporting. **Starter edition**: free and open-source for employee management. **Best for**: small and mid-sized organizations wanting a stable, simple employee database and leave system with a commercial company behind it.
 
-- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
   **Modular HR and attendance management**—PHP/MySQL, covering employee directory, leave management, time tracking, expense claims, and recruitment. **Best for**: SMBs seeking a lightweight, self-hosted PHP HRIS.
 
-- **[Sentrifugo](https://github.com/sapplica/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
+- **[Sentrifugo](https://github.com/sapplica/sentrifugo)** [![GitHub_Stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
   **Legacy open-source HRMS**—PHP/Zend Framework with performance appraisal, resource requisition, and leave management modules. **Note**: Officially discontinued by the original vendor; maintained via community forks.
 
-- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** [![GitHub stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers)  
+- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers)  
   **MIT-licensed, multi-tenant HRMS**—**One deployment serves many companies ("workspaces")**—each gets employee records, attendance, leave, **payroll for its country**, self-onboarding, documents, exits, performance, and an employee self-service portal. **Payroll**: **24 built-in country packs** (India, US, UK in depth) plus a generic engine making **119 countries selectable**. **Best for**: organizations wanting a self-hosted, multi-tenant HRIS with broad country-pack coverage and visible security engineering.
 
 - **[HRKit](https://pypi.org/project/hrkit/)**  
@@ -148,7 +148,7 @@ Star the repo if you find it useful!
 
 - **Euron Open HRMS is the most complete multi-tenant global option**: MIT-licensed, 24 built-in country packs plus 119 selectable, per-workspace KMS encryption, and Terraform deployment in one command . **However**, payroll depth varies by country—India, US, and UK are "in depth"; other countries use a generic engine .
 
-- **Frappe HR is the most mature project**: ~9,000 GitHub stars, commits in the past week, native payroll with tax slabs, and ERPNext accounting integration . Self-hosted free; Frappe Cloud from $5/month .
+- **Frappe HR is the most mature project**: ~9,000 GitHub_Stars, commits in the past week, native payroll with tax slabs, and ERPNext accounting integration . Self-hosted free; Frappe Cloud from $5/month .
 
 - **Odoo Community payroll requires Enterprise**: Payroll and Appraisals are **Enterprise-only**—pure Community deployment is limited to records, recruitment, and leave .
 
